@@ -1,9 +1,9 @@
 # Game Overview
 Title:  
-Platform: PC
-Genre: Arcade
-Rating:
-Target Market:
+Platform: PC  
+Genre: Arcade  
+Rating:  
+Target Market:  
 
 High Concept:
 
