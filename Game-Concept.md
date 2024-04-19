@@ -1,9 +1,9 @@
 # Game Overview
-Title:  
+Title: 
 Platform: PC  
 Genre: Arcade  
-Rating:  
-Target Market:  
+Rating: E
+Target Market: 
 
 High Concept:
 
@@ -16,7 +16,12 @@ The main objective of our game is to save as many people as possible as quickly 
 One player will control the helicopter and one player will raise/lower the rope to rescue people.
 
 # Player Experience
+The overall tone of the game is ___.
+The look of the game is low-poly with simple visuals.
 
+_Reference Photos_
+
+The game's narrative is that the player is tasked with rescuing people from a forest fire.
 
 # Game Team
 - Ariana Kim:
