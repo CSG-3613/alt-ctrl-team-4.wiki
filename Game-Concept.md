@@ -1,8 +1,8 @@
 # Game Overview
-Title: 
+Title: Rescue Helicopter  
 Platform: PC  
 Genre: Arcade  
-Rating: E
+Rating: E  
 Target Market: 
 
 High Concept:
