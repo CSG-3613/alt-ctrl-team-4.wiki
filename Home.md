@@ -1,1 +1,1 @@
-Welcome to the alt-ctrl-team-4 wiki!
+1. [Game Concept](https://github.com/CSG-3613/alt-ctrl-team-4/wiki/Game-Concept) | Version 1
