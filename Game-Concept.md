@@ -32,7 +32,8 @@ Survivors are stranded in a forest with a wildfire threatening their lives. A re
 Despite the serious setting of the game, the game's overall tone is lighthearted and simple with low-poly visuals. Splitting the control between the players gives rise to playful chaos as they learn to maneuver around trees and birds while soaring through the sky.
 
 _Reference Photo_
-![Screenshot (5)](https://github.com/CSG-3613/alt-ctrl-team-4/assets/106987854/262dd6ba-89fd-4117-8a05-0422a5f21bdc)
+![image](https://github.com/CSG-3613/alt-ctrl-team-4/assets/106987854/42f4deda-397f-498e-bd53-4a0ca1ca768a)
+
 
 # Game Team
 * Ariana Kim:
